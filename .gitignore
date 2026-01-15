@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+.yarn/
+
+# Build artifacts & Runtime Data (general)
+dist/
+build/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pids/
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Environment Variables
+.env
+*.env
+
+# Other
+*.pid
+*.seed
+
+# Backend
+src-tauri/target/
+src-tauri/gen/
+
+# Frontend
+openapi.json
